@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use these experimental materials, please cite the associated manuscript and this repository."
+title: "Multi-Qubit Hybrid Quantum Learning for Cardiovascular Disease Detection from Phonocardiograms"
+type: software
+authors:
+  - family-names: Anas
+    given-names: Muhammad
+    affiliation: "School of Engineering, Swinburne University of Technology"
+  - family-names: Nahavandi
+    given-names: Saeid
+    affiliation: "School of Engineering, Swinburne University of Technology"
+  - family-names: Zhang
+    given-names: Jingxin
+    affiliation: "School of Engineering, Swinburne University of Technology"

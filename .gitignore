@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+.env
+.DS_Store
+runs/
+# Local recordings, processed inputs, exact splits and labels; review redistribution before tracking.
+data/raw/
+data/processed/
+data/splits/
+data/y_test.npy

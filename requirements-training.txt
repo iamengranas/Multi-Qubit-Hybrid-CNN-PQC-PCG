@@ -1,0 +1,19 @@
+# Historical training notebook environment. Use a fresh Python 3.10/3.11 environment.
+# The notebook requested TFQ 0.7.3; its printed runtime reported 0.7.2.
+# The exact historical full dependency lockfile was not available.
+tensorflow==2.15.0
+tensorflow-quantum==0.7.3
+cirq==1.3.0
+protobuf==4.25.3
+numpy>=1.23,<2
+pandas
+scipy
+scikit-learn
+librosa
+soundfile
+pydub
+openpyxl
+matplotlib
+seaborn
+statsmodels
+jupyter
